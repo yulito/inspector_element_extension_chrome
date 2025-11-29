@@ -1,0 +1,37 @@
+<div id="floating-window-container">
+    <div id="floating-header">
+        <span class="header-title">Herramientas de Extensión</span>
+        <button id="close-button" title="Cerrar (se puede reabrir con el Pop-up)">X</button>
+    </div>
+
+    <div id="floating-body">
+        <p>Selecciona una acción a realizar en el DOM:</p>
+        
+        <button class="action-button" id="print-dom-button">
+            XPATH
+        </button>
+
+        <button class="action-button" id="css-action-button">
+            CSS
+        </button>
+
+        <button class="action-button" id="id-action-button">
+            ID
+        </button>        
+
+        <button class="action-button" id="clear-action-button">
+            LIMPIAR
+        </button>
+
+        <label for="content-selected">Elemento seleccionado:</label>
+        <input 
+            style="height: 20px;"
+            type="text" 
+            name="content-selected" 
+            id="content-selected" 
+            disabled>
+
+        <label for="">Historial</label>
+        <textarea name="area-story" id="area-story" cols=auto rows="10" disabled></textarea>
+    </div>    
+</div>
